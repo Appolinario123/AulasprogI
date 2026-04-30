@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário de Pré-Matrícula</title>
+  <link rel="stylesheet" href="formu.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Escola Virtual</h1>
+  <h2>Formulário de Pré-Matrícula</h2>
+
+  <form>
+
+    <fieldset>
+      <legend>Dados Pessoais</legend>
+
+      <label>Nome do Aluno:</label>
+      <input type="text" name="aluno"><br>
+
+      <label>Nascimento:</label>
+      <input type="text" size="2" placeholder="dd">
+      /
+      <input type="text" size="2" placeholder="mm">
+      /
+      <input type="text" size="4" placeholder="aaaa"><br>
+
+      <label>Nome da Mãe:</label>
+      <input type="text" name="mae"><br>
+
+      <label>Nome do Pai:</label>
+      <input type="text" name="pai"><br>
+
+      <label>Telefone:</label>
+      DDD <input type="text" size="2">
+      Tel <input type="text" size="8">
+      Ramal <input type="text" size="4"><br>
+
+      <label>E-mail:</label>
+      <input type="email" name="email"><br>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Informações de Matrícula</legend>
+
+      <label>Série:</label>
+      <select>
+        <option>pré-escolar</option>
+        <option>1º ano</option>
+        <option>2º ano</option>
+      </select><br>
+
+      <label>Turno:</label>
+      <div class="inline">
+        <input type="radio" name="turno" value="manha"> Manhã
+      </div>
+      <div class="inline">
+        <input type="radio" name="turno" value="tarde"> Tarde
+      </div><br>
+
+      <label>Atividades:</label><br>
+
+      <input type="checkbox"> Informática<br>
+      <input type="checkbox"> Música<br>
+      <input type="checkbox"> Balet<br>
+      <input type="checkbox"> Pintura<br>
+      <input type="checkbox"> Judô<br>
+      <input type="checkbox"> Futebol<br>
+
+    </fieldset>
+
+    <div class="buttons">
+      <button type="submit">Enviar Formulário</button>
+      <button type="reset">Limpar Campos</button>
+      <a href="index.html">
+      <button type="button">Página inicial</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>
